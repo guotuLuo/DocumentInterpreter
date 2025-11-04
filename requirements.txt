@@ -1,0 +1,12 @@
+PyQt6==6.6.1
+PyMuPDF==1.23.8
+Pillow==10.1.0
+requests==2.31.0
+pyautogui==0.9.54
+numpy==1.24.3
+opencv-python==4.8.1.78
+
+# macOS 专属依赖（仅在 macOS 安装）
+pyobjc==10.2; sys_platform == 'darwin'
+pyobjc-framework-Vision==10.2; sys_platform == 'darwin'
+pyobjc-framework-Quartz==10.2; sys_platform == 'darwin'
